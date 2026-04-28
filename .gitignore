@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build output
+
+
+# Logs
+*.log
+server_output.txt
+
+# Environment variables
+.env
+.env.local
+
+# IDE / OS files
+.vscode/
+.DS_Store
+Thumbs.db
